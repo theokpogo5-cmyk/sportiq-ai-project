@@ -1,4 +1,5 @@
 # Sportiq – AI-Powered Sports Intelligence
+
 ##Summary
 
 Sportiq is an AI-powered sports platform designed to bring football and basketball together. It uses artificial intelligence and sports data to identify patterns, analyze performance, summarize news, and help fans better understand the games they love.
