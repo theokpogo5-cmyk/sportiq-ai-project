@@ -1,10 +1,10 @@
-# sportiq-ai-project
-An AI-powered football and basketball analysis platform
+sportiq-ai-project
+
 Sportiq – AI-Powered Sports Intelligence
 
 Building AI course project
 
-## Summary
+Summary
 
 Sportiq is an AI-powered sports platform designed to bring football and basketball together. It uses artificial intelligence and sports data to identify patterns, analyze performance, summarize news, and help fans better understand the games they love.
 
@@ -51,15 +51,11 @@ Potential data sources include:
 
 Potential AI techniques include:
 
-Machine Learning: Analyze historical performance data and identify patterns.
-
-Classification: Categorize player performances and different match situations.
-
-Regression: Explore relationships between statistics and predict numerical outcomes.
-
-Natural Language Processing (NLP): Summarize sports news and make statistical information easier to understand.
-
-Recommendation Systems: Suggest teams, players, and sports content based on user interests.
+* Machine Learning: Analyze historical performance data and identify patterns.
+* Classification: Categorize player performances and different match situations.
+* Regression: Explore relationships between statistics and predict numerical outcomes.
+* Natural Language Processing (NLP): Summarize sports news and make statistical information easier to understand.
+* Recommendation Systems: Suggest teams, players, and sports content based on user interests.
 
 These are proposed features that would need to be tested before being used in a real application.
 
